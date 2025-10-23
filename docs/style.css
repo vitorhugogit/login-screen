@@ -1,0 +1,181 @@
+body{
+    margin: 0;
+    display: flex;
+    background-size: cover;
+    background-image: url(./img/ppppp.jpg);
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+
+  background-size: cover;
+  background-position: center;
+
+}
+
+
+/*caixa de logn*/
+.loginbox{
+    background: rgba(28, 108, 214, 0.596);
+    border: #fdfdfda4 1px solid;
+    width: 250px;
+    height: 300px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    margin: 0;
+    border-radius: 10px;
+    overflow: hidden;
+
+}
+
+ .loginbox p{
+    font-family:fantasy;
+    font-size: 25px;
+    color: #f3f3f3;
+ }
+
+
+ .user{
+    display: flex;
+    margin-top: 20px;
+ }
+
+#label1{
+    position: absolute;
+    font-family: fantasy;
+    font-size: 20px;
+    margin-top: -25px;
+    right: 160px;
+    color: rgb(241, 241, 241);
+}
+
+#user1{
+    width: 200px;
+    height: 30px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 5px;
+    padding-left: 10px;
+    font-size: 18px;
+    background: transparent;
+    color: white;
+}
+
+
+.password{
+    display: flex;
+    margin-top: 35px;
+}
+
+#label2{
+    position: absolute;
+    font-family: fantasy;
+    font-size: 20px;
+    right: 172px;
+    margin-top: -24px;
+    color: rgb(255, 255, 255);
+}
+
+#password1{
+    width: 200px;
+    height: 30px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 5px;
+    padding-left: 10px;
+    font-size: 18px;
+    background: transparent;
+    color: white;
+}
+
+#user1::placeholder{
+    color: rgba(255, 255, 255, 0.295);
+    font-family: arial;
+    font-size: 15px;
+}
+#password1::placeholder{
+    color: rgba(255, 255, 255, 0.24);
+    font-family: arial;
+    font-size: 15px;
+}
+
+
+#bot{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    margin-top: 30px;
+    right: 66px;
+    cursor: pointer;
+    font-family: fantasy;
+
+    
+    background: none;
+    padding: 10px 20px;
+    border: #f3f3f3 1px solid;
+    color: #f3f3f3;
+    border-radius: 5px;
+}
+
+#bot:hover{
+    color: rgba(10, 104, 226, 0.685);
+    background: #f3f3f3;
+    transition: 0.4s;
+}
+
+.cadastrar{
+    justify-content: center;
+    align-items: center;
+    display:flex;
+    flex-direction: column;
+    height: 100px;
+    width: 150px;
+    margin-top: 20px;
+    justify-content: flex-start;
+}
+
+.cadastrar #cadastrar-btn{
+    
+    color: aqua;
+    position: relative;
+    display:flow-root;
+    background-color: rgba(4, 80, 243, 0.651);
+
+    
+    padding: 10px 20px;
+    border: #f3f3f3 1px solid;
+    color: #f3f3f3;
+    border-radius: 5px;
+    font-family: fantasy;
+}
+    
+
+#msg{
+    justify-content: center;
+    align-items: center;
+    bottom: 40px;
+    
+}
+
+.alerta {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: rgba(220, 53, 69, 0.95); /* vermelho bootstrap */
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  z-index: 9999;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
